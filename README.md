@@ -11,20 +11,17 @@ The complete source for version 1.8.34 is in `router-manager-source-1.8.34.zip` 
 This tree was built and packaged with exactly these versions:
 
 - JDK 17
-- Gradle 8.11.1
-- Android Gradle Plugin 8.9.2
 - compileSdk 36, targetSdk 36, minSdk 24
-- buildToolsVersion "36.0.0"
 
-`android.suppressUnsupportedCompileSdk=36` is set in `gradle.properties`.
+Build without Gradle: `aapt2 compile/link` → `javac` → `d8` → `zipalign` → `apksigner`. The exact commands are in `build4.sh`.
 
 ## Not in this repository
 
-The release keystore and its password are deliberately absent. Signing happens outside this repository.
+The release keystore and its password are deliberately absent, and the build scripts read the keystore password from the `RM_KS_PASS` environment variable. Signing happens outside this repository.
 
 ## Version
 
 1.8.34 (versionCode 110).
 
 - APK sha256: `b0fda33cf3267b06170cce1ca0d663c75aff932b90751774e0ca564197b22320`
-- Source ZIP sha256: `3fa0e929378a6736bf5e87e8702d2c4494624eb6683e2720a2adc2ea683bb07f`
+- Source ZIP sha256: `e746ddc6cf938c5796bb4fb62c4e1552994844c281e890919d9b9ffc8fa16e68`
