@@ -1,0 +1,2 @@
+6c4ded4cead4eb9c2aec8b3eeabf10aac2fc665a1d8b3213408e7bbb869f3e8a  router-manager-1.8.47.aab
+f814a58abaa0969bcb85b4098e989445f5138c743add9f1ca76567a8b81d365c  router-manager-1.8.47.apk
