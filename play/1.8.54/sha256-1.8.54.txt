@@ -1,0 +1,3 @@
+ead035a3b0ab631991f6eee23e72b894f1de1ad40f35d692af3cff7224ac7062  router-manager-1.8.54.aab
+850090518602c00884765aadde079dca72dfc273ca39ea6eb8fd366ca6563697  router-manager-1.8.54-test-unlocked.apk
+0814ac2d1ca14aa1617d2785470280a28a9b3e4d6184246bd38b5b9aec6a9296  router-manager-1.8.54.apk
