@@ -1,10 +1,10 @@
-# Router Manager — source
+# WiFi Router Control — source
 
-Android app for the Huawei ONT HG8145V5 (WE Egypt, admin UI 192.168.100.1). Arabic UI, RTL, formal Arabic.
+Android app for the Huawei ONT HG8145V5 (WE Egypt, admin UI 192.168.100.1). Arabic UI, RTL, formal Arabic. Package `com.hazem.rm`.
 
 ## Status
 
-The complete source for version 1.8.31 is in `router-manager-source-1.8.31.zip` in this repository, with its sha256 below. The file tree is being committed across follow-up commits; until it is complete, the ZIP is the authoritative copy of the source.
+The complete source for version 1.8.34 is in `router-manager-source-1.8.34.zip` in this repository, with its sha256 below. The ZIP is the authoritative copy of the source.
 
 ## Proven toolchain
 
@@ -24,4 +24,7 @@ The release keystore and its password are deliberately absent. Signing happens o
 
 ## Version
 
-1.8.31 (versionCode 107). APK sha256: `fe133ab461a8ca8d5c0a0016ee983f8f5646fa062bb0dfeed0856f753319e363`
+1.8.34 (versionCode 110).
+
+- APK sha256: `b0fda33cf3267b06170cce1ca0d663c75aff932b90751774e0ca564197b22320`
+- Source ZIP sha256: `3fa0e929378a6736bf5e87e8702d2c4494624eb6683e2720a2adc2ea683bb07f`
