@@ -15,9 +15,10 @@
 - **Full description:** من `01-store-listing-ar.md`.
 
 ## 3) سياسة الخصوصية
-- انشر نص `02-privacy-policy-ar.md` على رابط عام (Google Doc أو صفحة ويب)، وحط الرابط في:
-  Store presence → App content → Privacy policy.
-- **لازم يتحدد بريد التواصل قبل النشر.**
+- الرابط الجاهز (مستند عام، قراءة فقط لأي شخص عنده الرابط):
+  https://docs.google.com/document/d/1uamHO5_aAAkCP7ALe_HS9u8p_sSGOes2dtzaoKFi7XE/edit?usp=sharing
+- حطه في: Store presence → App content → Privacy policy.
+- بريد التواصل داخل السياسة: **hazem.elkashef@gmail.com**.
 
 ## 4) App content (كل قسم لازم يتحفظ)
 - **Privacy policy:** الرابط من فوق.

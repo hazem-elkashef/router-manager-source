@@ -14,6 +14,10 @@
 | `05-upload-steps.md` | خطوات الرفع في الكونسول |
 | `06-screenshots-needed.md` | الصور المطلوبة من التليفون |
 | `07-changelog-1.8.46.md` | تغييرات النسخة |
+| `mockup-paid-locks.png` | موكاب شاشة النسخة الكاملة والقفل والإعلان (تصميم، مش مبني) |
+
+**سياسة الخصوصية المنشورة:** https://docs.google.com/document/d/1uamHO5_aAAkCP7ALe_HS9u8p_sSGOes2dtzaoKFi7XE/edit?usp=sharing
+(بريد التواصل: hazem.elkashef@gmail.com)
 
 ## التفاصيل التقنية
 - package: `com.hazem.rm`
