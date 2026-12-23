@@ -1,0 +1,5 @@
+e68c8a9c5af2101133dd7ac34655cd94211032cb19f9c4fbe1d5c704c807dc10  router-manager-1.8.59-test.apk
+3cfdf8a901683fa78d582d2f70ebbd236b60a6f3d632e0cd1d1dcf2409b198c1  router-manager-1.8.59.apk
+6ed70ba25e493b2d5323f88e194a1cd6544d4e3f66cded8301ca5da574dcc5e6  router-manager-1.8.59.aab
+9063c93b113044b7a6f037ccc12081e0d8e27acaa8f205b43bddf8e136ca6014  router-manager-source-1.8.59.zip
+b6a7ffb901bf8b2c016a34b0319dcc158e635369b39b79b17ddab2be7c825de0  changelog-1.8.59-ar.md
